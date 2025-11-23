@@ -1,0 +1,7 @@
+C:\Users\Usuario\source\repos\Servicios\Archivos_delegados_lambdas\Archivos_delegados_lambdas\bin\Debug\Archivos_delegados_lambdas.exe.config
+C:\Users\Usuario\source\repos\Servicios\Archivos_delegados_lambdas\Archivos_delegados_lambdas\bin\Debug\Archivos_delegados_lambdas.exe
+C:\Users\Usuario\source\repos\Servicios\Archivos_delegados_lambdas\Archivos_delegados_lambdas\bin\Debug\Archivos_delegados_lambdas.pdb
+C:\Users\Usuario\source\repos\Servicios\Archivos_delegados_lambdas\Archivos_delegados_lambdas\obj\Debug\ls.csproj.AssemblyReference.cache
+C:\Users\Usuario\source\repos\Servicios\Archivos_delegados_lambdas\Archivos_delegados_lambdas\obj\Debug\ls.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\source\repos\Servicios\Archivos_delegados_lambdas\Archivos_delegados_lambdas\obj\Debug\Archivos_delegados_lambdas.exe
+C:\Users\Usuario\source\repos\Servicios\Archivos_delegados_lambdas\Archivos_delegados_lambdas\obj\Debug\Archivos_delegados_lambdas.pdb

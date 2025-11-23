@@ -1,0 +1,119 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Usuario\\source\\repos\\Servicios\\Archivos_delegados_lambdas\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BA8AA3F6-B6ED-47A0-A444-45FF7596DABC}|Ejercicio5\\Ejercicio5.csproj|c:\\users\\usuario\\source\\repos\\servicios\\archivos_delegados_lambdas\\ejercicio5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA8AA3F6-B6ED-47A0-A444-45FF7596DABC}|Ejercicio5\\Ejercicio5.csproj|solutionrelative:ejercicio5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{012B8CA1-70A5-47D1-A004-68A4690AD573}|Ejercicio4\\Ejercicio4.csproj|c:\\users\\usuario\\source\\repos\\servicios\\archivos_delegados_lambdas\\ejercicio4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{012B8CA1-70A5-47D1-A004-68A4690AD573}|Ejercicio4\\Ejercicio4.csproj|solutionrelative:ejercicio4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40F46D34-E884-427B-9063-7B4447AF7A96}|Ejercicio2\\Ejercicio2.csproj|c:\\users\\usuario\\source\\repos\\servicios\\archivos_delegados_lambdas\\ejercicio2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40F46D34-E884-427B-9063-7B4447AF7A96}|Ejercicio2\\Ejercicio2.csproj|solutionrelative:ejercicio2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8177F0B-A042-48E4-8E3F-F63BD3084C24}|newFile\\newFile.csproj|C:\\Users\\Usuario\\source\\repos\\Servicios\\Archivos_delegados_lambdas\\newfile\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8177F0B-A042-48E4-8E3F-F63BD3084C24}|newFile\\newFile.csproj|solutionrelative:newfile\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0416251D-F592-49F9-B95C-E9BC0810E404}|cat\\cat.csproj|C:\\Users\\Usuario\\source\\repos\\Servicios\\Archivos_delegados_lambdas\\cat\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0416251D-F592-49F9-B95C-E9BC0810E404}|cat\\cat.csproj|solutionrelative:cat\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72F18BF0-6DB8-4597-9FB9-4F3E48941265}|Archivos_delegados_lambdas\\Ejercicio1.csproj|C:\\Users\\Usuario\\source\\repos\\Servicios\\Archivos_delegados_lambdas\\archivos_delegados_lambdas\\ls.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72F18BF0-6DB8-4597-9FB9-4F3E48941265}|Archivos_delegados_lambdas\\Ejercicio1.csproj|solutionrelative:archivos_delegados_lambdas\\ls.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\Servicios\\Archivos_delegados_lambdas\\Ejercicio5\\Program.cs",
+              "RelativeDocumentMoniker": "Ejercicio5\\Program.cs",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\Servicios\\Archivos_delegados_lambdas\\Ejercicio5\\Program.cs*",
+              "RelativeToolTip": "Ejercicio5\\Program.cs*",
+              "ViewState": "AgIAADQAAAAAAAAAAAAowE4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T13:33:35.138Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\Servicios\\Archivos_delegados_lambdas\\Ejercicio4\\Program.cs",
+              "RelativeDocumentMoniker": "Ejercicio4\\Program.cs",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\Servicios\\Archivos_delegados_lambdas\\Ejercicio4\\Program.cs",
+              "RelativeToolTip": "Ejercicio4\\Program.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAQwEkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T13:13:02.847Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\Servicios\\Archivos_delegados_lambdas\\Ejercicio2\\Program.cs",
+              "RelativeDocumentMoniker": "Ejercicio2\\Program.cs",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\Servicios\\Archivos_delegados_lambdas\\Ejercicio2\\Program.cs",
+              "RelativeToolTip": "Ejercicio2\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T10:18:11.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\Servicios\\Archivos_delegados_lambdas\\newFile\\Program.cs",
+              "RelativeDocumentMoniker": "newFile\\Program.cs",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\Servicios\\Archivos_delegados_lambdas\\newFile\\Program.cs",
+              "RelativeToolTip": "newFile\\Program.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAmwEQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T10:03:19.429Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\Servicios\\Archivos_delegados_lambdas\\cat\\Program.cs",
+              "RelativeDocumentMoniker": "cat\\Program.cs",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\Servicios\\Archivos_delegados_lambdas\\cat\\Program.cs",
+              "RelativeToolTip": "cat\\Program.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAqwFMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T09:34:10.654Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ls.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\Servicios\\Archivos_delegados_lambdas\\Archivos_delegados_lambdas\\ls.cs",
+              "RelativeDocumentMoniker": "Archivos_delegados_lambdas\\ls.cs",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\Servicios\\Archivos_delegados_lambdas\\Archivos_delegados_lambdas\\ls.cs",
+              "RelativeToolTip": "Archivos_delegados_lambdas\\ls.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAQwFUAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T08:23:19.608Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

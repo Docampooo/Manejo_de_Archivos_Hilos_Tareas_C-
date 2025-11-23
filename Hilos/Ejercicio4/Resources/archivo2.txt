@@ -1,0 +1,2 @@
+Segundo archivo de texto. Aquí aparece varias veces la palabra prueba.
+prueba. PRUEBA.

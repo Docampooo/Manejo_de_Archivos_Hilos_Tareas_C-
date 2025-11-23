@@ -1,0 +1,8 @@
+C:\Users\Usuario\source\repos\Servicios\Hilos\Hilos\bin\Debug\Hilos.exe.config
+C:\Users\Usuario\source\repos\Servicios\Hilos\Hilos\bin\Debug\Hilos.exe
+C:\Users\Usuario\source\repos\Servicios\Hilos\Hilos\bin\Debug\Hilos.pdb
+C:\Users\Usuario\source\repos\Servicios\Hilos\Hilos\obj\Debug\Ejercicio1.csproj.AssemblyReference.cache
+C:\Users\Usuario\source\repos\Servicios\Hilos\Hilos\obj\Debug\Ejercicio1.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\source\repos\Servicios\Hilos\Hilos\obj\Debug\Hilos.exe
+C:\Users\Usuario\source\repos\Servicios\Hilos\Hilos\obj\Debug\Hilos.pdb
+C:\Users\Usuario\source\repos\Servicios\Hilos\Hilos\obj\Debug\Hilos.exe.config

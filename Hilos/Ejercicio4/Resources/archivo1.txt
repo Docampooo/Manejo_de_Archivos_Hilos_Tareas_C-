@@ -1,0 +1,2 @@
+Este es un archivo de prueba con palabras aleatorias como gato, sol,
+mesa, y la palabra clave: BUSCAR.
